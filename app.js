@@ -27,7 +27,7 @@ app.use(session({
   saveUninitialized: true,
   cookie: { secure: false }
 }));
-app.use(flash());
+~app.use(flash());
 
 app.use((req, res, next) => {
   res.locals.messages = {
